@@ -1,0 +1,396 @@
+
+spine_lihui_tongguheren.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bb1
+  rotate: false
+  xy: 2, 12
+  size: 1990, 1980
+  orig: 1990, 1987
+  offset: 0, 7
+  index: -1
+
+spine_lihui_tongguheren2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a13
+  rotate: true
+  xy: 1752, 666
+  size: 542, 205
+  orig: 543, 206
+  offset: 1, 0
+  index: -1
+a14
+  rotate: false
+  xy: 1588, 364
+  size: 366, 300
+  orig: 366, 300
+  offset: 0, 0
+  index: -1
+a16
+  rotate: false
+  xy: 2, 1344
+  size: 951, 700
+  orig: 951, 700
+  offset: 0, 0
+  index: -1
+a19
+  rotate: true
+  xy: 1464, 720
+  size: 543, 286
+  orig: 543, 286
+  offset: 0, 0
+  index: -1
+a21
+  rotate: true
+  xy: 955, 1778
+  size: 266, 941
+  orig: 280, 941
+  offset: 14, 0
+  index: -1
+a24
+  rotate: false
+  xy: 2, 788
+  size: 807, 554
+  orig: 820, 610
+  offset: 0, 56
+  index: -1
+a24-1
+  rotate: false
+  xy: 1577, 109
+  size: 376, 207
+  orig: 389, 207
+  offset: 0, 0
+  index: -1
+a28
+  rotate: true
+  xy: 2, 259
+  size: 527, 479
+  orig: 541, 479
+  offset: 0, 0
+  index: -1
+a29
+  rotate: false
+  xy: 811, 681
+  size: 651, 582
+  orig: 651, 582
+  offset: 0, 0
+  index: -1
+a3
+  rotate: true
+  xy: 1178, 2
+  size: 314, 397
+  orig: 314, 397
+  offset: 0, 0
+  index: -1
+a33
+  rotate: true
+  xy: 2, 17
+  size: 240, 426
+  orig: 240, 437
+  offset: 0, 0
+  index: -1
+a50
+  rotate: false
+  xy: 1797, 1210
+  size: 175, 566
+  orig: 175, 566
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 955, 1265
+  size: 840, 511
+  orig: 840, 512
+  offset: 0, 0
+  index: -1
+mm1
+  rotate: true
+  xy: 1464, 318
+  size: 400, 122
+  orig: 400, 122
+  offset: 0, 0
+  index: -1
+mm2
+  rotate: true
+  xy: 483, 154
+  size: 525, 381
+  orig: 525, 381
+  offset: 0, 0
+  index: -1
+mm3
+  rotate: false
+  xy: 1178, 321
+  size: 231, 358
+  orig: 231, 358
+  offset: 0, 0
+  index: -1
+mm4
+  rotate: false
+  xy: 866, 180
+  size: 310, 499
+  orig: 310, 499
+  offset: 0, 0
+  index: -1
+
+spine_lihui_tongguheren3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: true
+  xy: 947, 789
+  size: 112, 62
+  orig: 112, 63
+  offset: 0, 1
+  index: -1
+a10
+  rotate: true
+  xy: 996, 614
+  size: 44, 26
+  orig: 44, 26
+  offset: 0, 0
+  index: -1
+a11
+  rotate: true
+  xy: 996, 570
+  size: 42, 25
+  orig: 42, 25
+  offset: 0, 0
+  index: -1
+a12
+  rotate: true
+  xy: 618, 663
+  size: 53, 15
+  orig: 53, 15
+  offset: 0, 0
+  index: -1
+a15
+  rotate: false
+  xy: 655, 646
+  size: 289, 223
+  orig: 289, 223
+  offset: 0, 0
+  index: -1
+a17
+  rotate: true
+  xy: 1008, 942
+  size: 33, 13
+  orig: 33, 13
+  offset: 0, 0
+  index: -1
+a18
+  rotate: false
+  xy: 286, 470
+  size: 264, 261
+  orig: 264, 261
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 798, 417
+  size: 106, 227
+  orig: 109, 230
+  offset: 0, 0
+  index: -1
+a20
+  rotate: false
+  xy: 552, 646
+  size: 63, 41
+  orig: 63, 41
+  offset: 0, 0
+  index: -1
+a22
+  rotate: false
+  xy: 552, 491
+  size: 244, 153
+  orig: 244, 201
+  offset: 0, 0
+  index: -1
+a23
+  rotate: true
+  xy: 2, 619
+  size: 201, 282
+  orig: 202, 283
+  offset: 0, 1
+  index: -1
+a25
+  rotate: false
+  xy: 906, 435
+  size: 88, 209
+  orig: 88, 209
+  offset: 0, 0
+  index: -1
+a26
+  rotate: true
+  xy: 286, 733
+  size: 87, 277
+  orig: 87, 277
+  offset: 0, 0
+  index: -1
+a27
+  rotate: false
+  xy: 416, 326
+  size: 92, 142
+  orig: 92, 142
+  offset: 0, 0
+  index: -1
+a31
+  rotate: false
+  xy: 2, 426
+  size: 237, 191
+  orig: 238, 191
+  offset: 1, 0
+  index: -1
+a32
+  rotate: true
+  xy: 345, 822
+  size: 200, 308
+  orig: 200, 312
+  offset: 0, 4
+  index: -1
+a35
+  rotate: true
+  xy: 655, 871
+  size: 151, 290
+  orig: 151, 294
+  offset: 0, 0
+  index: -1
+a36
+  rotate: false
+  xy: 947, 903
+  size: 59, 119
+  orig: 59, 119
+  offset: 0, 0
+  index: -1
+a37
+  rotate: true
+  xy: 946, 708
+  size: 79, 62
+  orig: 79, 62
+  offset: 0, 0
+  index: -1
+a38
+  rotate: true
+  xy: 734, 323
+  size: 92, 139
+  orig: 92, 139
+  offset: 0, 0
+  index: -1
+a39
+  rotate: true
+  xy: 552, 403
+  size: 86, 180
+  orig: 86, 180
+  offset: 0, 0
+  index: -1
+a4
+  rotate: true
+  xy: 552, 689
+  size: 27, 64
+  orig: 27, 64
+  offset: 0, 0
+  index: -1
+a40
+  rotate: true
+  xy: 241, 521
+  size: 45, 37
+  orig: 45, 37
+  offset: 0, 0
+  index: -1
+a41
+  rotate: true
+  xy: 2, 822
+  size: 200, 341
+  orig: 200, 342
+  offset: 0, 0
+  index: -1
+a42
+  rotate: false
+  xy: 875, 286
+  size: 138, 129
+  orig: 138, 129
+  offset: 0, 0
+  index: -1
+a43
+  rotate: true
+  xy: 2, 299
+  size: 125, 171
+  orig: 126, 171
+  offset: 0, 0
+  index: -1
+a44
+  rotate: false
+  xy: 565, 718
+  size: 77, 102
+  orig: 77, 102
+  offset: 0, 0
+  index: -1
+a45
+  rotate: true
+  xy: 241, 568
+  size: 49, 27
+  orig: 49, 27
+  offset: 0, 0
+  index: -1
+a46
+  rotate: true
+  xy: 946, 660
+  size: 46, 64
+  orig: 46, 64
+  offset: 0, 0
+  index: -1
+a47
+  rotate: false
+  xy: 241, 478
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+a5
+  rotate: false
+  xy: 635, 698
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+a51
+  rotate: true
+  xy: 1008, 977
+  size: 45, 13
+  orig: 45, 13
+  offset: 0, 0
+  index: -1
+a6
+  rotate: false
+  xy: 635, 679
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+a7
+  rotate: true
+  xy: 1008, 917
+  size: 23, 9
+  orig: 23, 9
+  offset: 0, 0
+  index: -1
+a8
+  rotate: true
+  xy: 241, 321
+  size: 147, 173
+  orig: 147, 173
+  offset: 0, 0
+  index: -1
+a9
+  rotate: true
+  xy: 734, 460
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1

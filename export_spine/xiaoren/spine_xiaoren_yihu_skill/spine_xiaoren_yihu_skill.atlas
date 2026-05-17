@@ -1,0 +1,111 @@
+
+spine_xiaoren_yihu_skill.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_qi/FX_qi_00000
+  rotate: true
+  xy: 2, 272
+  size: 115, 172
+  orig: 140, 184
+  offset: 15, 8
+  index: -1
+FX/FX_qi/FX_qi_00001
+  rotate: true
+  xy: 176, 274
+  size: 111, 172
+  orig: 140, 184
+  offset: 14, 7
+  index: -1
+FX/FX_qi/FX_qi_00002
+  rotate: true
+  xy: 2, 163
+  size: 107, 167
+  orig: 140, 184
+  offset: 13, 12
+  index: -1
+FX/FX_qi/FX_qi_00007
+  rotate: true
+  xy: 176, 158
+  size: 114, 172
+  orig: 140, 184
+  offset: 11, 7
+  index: -1
+FX/FX_qi/FX_qi_00008
+  rotate: false
+  xy: 350, 154
+  size: 120, 172
+  orig: 140, 184
+  offset: 9, 8
+  index: -1
+FX/FX_qi/FX_qi_00009
+  rotate: true
+  xy: 179, 387
+  size: 114, 173
+  orig: 140, 184
+  offset: 15, 6
+  index: -1
+FX/FX_qi/FX_qi_00010
+  rotate: true
+  xy: 2, 389
+  size: 112, 175
+  orig: 140, 184
+  offset: 17, 5
+  index: -1
+FX/FX_qi/FX_qi_00011
+  rotate: false
+  xy: 354, 328
+  size: 114, 173
+  orig: 140, 184
+  offset: 16, 6
+  index: -1
+FX/FX_yanchen/FX_yanchen_00000
+  rotate: true
+  xy: 470, 351
+  size: 73, 28
+  orig: 102, 51
+  offset: 16, 11
+  index: -1
+FX/FX_yanchen/FX_yanchen_00001
+  rotate: true
+  xy: 472, 203
+  size: 71, 27
+  orig: 102, 51
+  offset: 15, 11
+  index: -1
+FX/FX_yanchen/FX_yanchen_00002
+  rotate: true
+  xy: 472, 131
+  size: 70, 27
+  orig: 102, 51
+  offset: 14, 10
+  index: -1
+FX/FX_yanchen/FX_yanchen_00003
+  rotate: false
+  xy: 151, 128
+  size: 70, 28
+  orig: 102, 51
+  offset: 14, 10
+  index: -1
+FX/FX_yanchen/FX_yanchen_00004
+  rotate: true
+  xy: 472, 276
+  size: 73, 29
+  orig: 102, 51
+  offset: 14, 10
+  index: -1
+FX/FX_yanchen/FX_yanchen_00005
+  rotate: true
+  xy: 470, 426
+  size: 75, 28
+  orig: 102, 51
+  offset: 14, 11
+  index: -1
+FX/daoguang
+  rotate: false
+  xy: 2, 65
+  size: 147, 96
+  orig: 205, 205
+  offset: 23, 51
+  index: -1

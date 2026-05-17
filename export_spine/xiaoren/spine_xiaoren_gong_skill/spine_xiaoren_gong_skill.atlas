@@ -1,0 +1,41 @@
+
+spine_xiaoren_gong_skill.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx_gongjian/Fx_gongjian_00000
+  rotate: false
+  xy: 2, 26
+  size: 92, 23
+  orig: 112, 34
+  offset: 6, 6
+  index: -1
+Fx_gongjian/Fx_gongjian_00001
+  rotate: false
+  xy: 2, 78
+  size: 98, 23
+  orig: 112, 34
+  offset: 6, 6
+  index: -1
+Fx_gongjian/Fx_gongjian_00002
+  rotate: false
+  xy: 2, 103
+  size: 100, 23
+  orig: 112, 34
+  offset: 6, 5
+  index: -1
+Fx_gongjian/Fx_gongjian_00003
+  rotate: false
+  xy: 2, 51
+  size: 97, 25
+  orig: 112, 34
+  offset: 6, 5
+  index: -1
+Fx_gongjian/Fx_gongjian_00004
+  rotate: true
+  xy: 104, 31
+  size: 95, 22
+  orig: 112, 34
+  offset: 6, 6
+  index: -1

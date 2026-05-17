@@ -1,0 +1,216 @@
+
+spine_xiaoren_shijieshu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shijieshu_0
+  rotate: false
+  xy: 2, 28
+  size: 43, 38
+  orig: 43, 38
+  offset: 0, 0
+  index: -1
+shijieshu_1
+  rotate: false
+  xy: 71, 48
+  size: 58, 32
+  orig: 58, 32
+  offset: 0, 0
+  index: -1
+shijieshu_10
+  rotate: true
+  xy: 2, 113
+  size: 28, 85
+  orig: 28, 85
+  offset: 0, 0
+  index: -1
+shijieshu_11
+  rotate: false
+  xy: 2, 143
+  size: 134, 88
+  orig: 134, 88
+  offset: 0, 0
+  index: -1
+shijieshu_12
+  rotate: false
+  xy: 138, 131
+  size: 88, 46
+  orig: 88, 46
+  offset: 0, 0
+  index: -1
+shijieshu_13
+  rotate: true
+  xy: 89, 82
+  size: 47, 77
+  orig: 47, 77
+  offset: 0, 0
+  index: -1
+shijieshu_14
+  rotate: false
+  xy: 281, 325
+  size: 34, 72
+  orig: 34, 72
+  offset: 0, 0
+  index: -1
+shijieshu_15
+  rotate: false
+  xy: 168, 67
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+shijieshu_16
+  rotate: true
+  xy: 281, 198
+  size: 116, 141
+  orig: 116, 141
+  offset: 0, 0
+  index: -1
+shijieshu_17
+  rotate: false
+  xy: 2, 233
+  size: 160, 85
+  orig: 160, 85
+  offset: 0, 0
+  index: -1
+shijieshu_18
+  rotate: false
+  xy: 179, 236
+  size: 100, 161
+  orig: 100, 161
+  offset: 0, 0
+  index: -1
+shijieshu_19
+  rotate: true
+  xy: 2, 320
+  size: 77, 175
+  orig: 77, 175
+  offset: 0, 0
+  index: -1
+shijieshu_2
+  rotate: false
+  xy: 485, 195
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+shijieshu_20
+  rotate: true
+  xy: 131, 42
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+shijieshu_21
+  rotate: true
+  xy: 424, 181
+  size: 133, 59
+  orig: 133, 59
+  offset: 0, 0
+  index: -1
+shijieshu_22
+  rotate: true
+  xy: 323, 316
+  size: 191, 173
+  orig: 191, 173
+  offset: 0, 0
+  index: -1
+shijieshu_23
+  rotate: true
+  xy: 388, 75
+  size: 38, 70
+  orig: 38, 70
+  offset: 0, 0
+  index: -1
+shijieshu_24
+  rotate: true
+  xy: 138, 179
+  size: 52, 126
+  orig: 52, 126
+  offset: 0, 0
+  index: -1
+shijieshu_25
+  rotate: false
+  xy: 312, 46
+  size: 74, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+shijieshu_26
+  rotate: true
+  xy: 388, 35
+  size: 38, 44
+  orig: 38, 44
+  offset: 0, 0
+  index: -1
+shijieshu_27
+  rotate: true
+  xy: 266, 132
+  size: 64, 111
+  orig: 64, 111
+  offset: 0, 0
+  index: -1
+shijieshu_28
+  rotate: false
+  xy: 379, 115
+  size: 110, 64
+  orig: 110, 64
+  offset: 0, 0
+  index: -1
+shijieshu_29
+  rotate: false
+  xy: 460, 51
+  size: 41, 62
+  orig: 41, 62
+  offset: 0, 0
+  index: -1
+shijieshu_3
+  rotate: true
+  xy: 2, 399
+  size: 108, 319
+  orig: 108, 319
+  offset: 0, 0
+  index: -1
+shijieshu_4
+  rotate: true
+  xy: 379, 181
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+shijieshu_5
+  rotate: false
+  xy: 228, 132
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+shijieshu_6
+  rotate: true
+  xy: 161, 37
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+shijieshu_7
+  rotate: true
+  xy: 2, 68
+  size: 43, 67
+  orig: 43, 67
+  offset: 0, 0
+  index: -1
+shijieshu_8
+  rotate: false
+  xy: 228, 66
+  size: 82, 64
+  orig: 82, 64
+  offset: 0, 0
+  index: -1
+shijieshu_9
+  rotate: false
+  xy: 485, 231
+  size: 22, 83
+  orig: 22, 83
+  offset: 0, 0
+  index: -1

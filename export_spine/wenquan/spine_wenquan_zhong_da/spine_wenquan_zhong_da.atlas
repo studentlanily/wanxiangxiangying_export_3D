@@ -1,0 +1,20 @@
+
+spine_wenquan_zhong_da.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhong_da_1
+  rotate: true
+  xy: 551, 505
+  size: 221, 175
+  orig: 221, 175
+  offset: 0, 0
+  index: -1
+zhong_da_2
+  rotate: false
+  xy: 2, 413
+  size: 547, 313
+  orig: 547, 313
+  offset: 0, 0
+  index: -1

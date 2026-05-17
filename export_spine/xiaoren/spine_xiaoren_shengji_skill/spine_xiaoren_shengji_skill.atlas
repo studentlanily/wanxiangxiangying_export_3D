@@ -1,0 +1,97 @@
+
+spine_xiaoren_shengji_skill.png
+size: 558,558
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/FX_shandian_a/FX_shandian_a_00000
+  rotate: true
+  xy: 142, 5
+  size: 129, 144
+  orig: 192, 192
+  offset: 22, 28
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00001
+  rotate: false
+  xy: 418, 2
+  size: 129, 144
+  orig: 192, 192
+  offset: 22, 28
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00003
+  rotate: true
+  xy: 2, 2
+  size: 132, 138
+  orig: 192, 192
+  offset: 13, 28
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00005
+  rotate: true
+  xy: 2, 136
+  size: 162, 129
+  orig: 192, 192
+  offset: 9, 33
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00006
+  rotate: true
+  xy: 133, 136
+  size: 162, 129
+  orig: 192, 192
+  offset: 9, 33
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00008
+  rotate: true
+  xy: 260, 395
+  size: 161, 122
+  orig: 192, 192
+  offset: 10, 35
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00010
+  rotate: true
+  xy: 264, 241
+  size: 152, 118
+  orig: 192, 192
+  offset: 19, 36
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00011
+  rotate: true
+  xy: 384, 148
+  size: 152, 118
+  orig: 192, 192
+  offset: 19, 36
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00013
+  rotate: false
+  xy: 384, 432
+  size: 156, 124
+  orig: 192, 192
+  offset: 19, 42
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00017
+  rotate: false
+  xy: 384, 302
+  size: 155, 128
+  orig: 192, 192
+  offset: 13, 35
+  index: -1
+images/FX_shandian_a/FX_shandian_a_00019
+  rotate: true
+  xy: 288, 2
+  size: 138, 128
+  orig: 192, 192
+  offset: 18, 34
+  index: -1
+images/huan
+  rotate: false
+  xy: 2, 300
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+images/yuan
+  rotate: false
+  xy: 264, 142
+  size: 96, 97
+  orig: 96, 97
+  offset: 0, 0
+  index: -1

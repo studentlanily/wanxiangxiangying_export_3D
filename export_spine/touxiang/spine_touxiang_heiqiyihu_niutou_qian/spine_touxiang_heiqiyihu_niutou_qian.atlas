@@ -1,0 +1,62 @@
+
+spine_touxiang_heiqiyihu_niutou_qian.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+r2
+  rotate: false
+  xy: 2, 710
+  size: 512, 292
+  orig: 517, 292
+  offset: 2, 0
+  index: -1
+r3
+  rotate: false
+  xy: 694, 683
+  size: 159, 145
+  orig: 159, 145
+  offset: 0, 0
+  index: -1
+r4
+  rotate: false
+  xy: 924, 792
+  size: 64, 36
+  orig: 66, 40
+  offset: 0, 4
+  index: -1
+r5
+  rotate: false
+  xy: 855, 770
+  size: 61, 36
+  orig: 61, 36
+  offset: 0, 0
+  index: -1
+r6
+  rotate: true
+  xy: 516, 771
+  size: 73, 176
+  orig: 73, 176
+  offset: 0, 0
+  index: -1
+r7
+  rotate: true
+  xy: 516, 846
+  size: 156, 243
+  orig: 156, 243
+  offset: 0, 0
+  index: -1
+r8
+  rotate: true
+  xy: 761, 830
+  size: 172, 241
+  orig: 172, 241
+  offset: 0, 0
+  index: -1
+r9
+  rotate: false
+  xy: 855, 808
+  size: 67, 20
+  orig: 67, 21
+  offset: 0, 1
+  index: -1

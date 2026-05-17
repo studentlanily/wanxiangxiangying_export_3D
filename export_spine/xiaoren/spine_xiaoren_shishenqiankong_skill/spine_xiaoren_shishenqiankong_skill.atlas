@@ -1,0 +1,209 @@
+
+spine_xiaoren_shishenqiankong_skill.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx_zhiliao/Fx_zhiliao_00000
+  rotate: false
+  xy: 276, 218
+  size: 83, 47
+  orig: 128, 128
+  offset: 25, 32
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00001
+  rotate: false
+  xy: 2, 140
+  size: 84, 57
+  orig: 128, 128
+  offset: 24, 32
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00002
+  rotate: false
+  xy: 189, 281
+  size: 86, 62
+  orig: 128, 128
+  offset: 22, 30
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00003
+  rotate: false
+  xy: 189, 212
+  size: 85, 67
+  orig: 128, 128
+  offset: 22, 26
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00004
+  rotate: false
+  xy: 2, 199
+  size: 88, 74
+  orig: 128, 128
+  offset: 19, 22
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00005
+  rotate: false
+  xy: 391, 347
+  size: 90, 79
+  orig: 128, 128
+  offset: 19, 20
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00006
+  rotate: false
+  xy: 298, 351
+  size: 91, 80
+  orig: 128, 128
+  offset: 20, 20
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00007
+  rotate: false
+  xy: 292, 267
+  size: 90, 82
+  orig: 128, 128
+  offset: 22, 22
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00008
+  rotate: false
+  xy: 384, 267
+  size: 89, 78
+  orig: 128, 128
+  offset: 22, 21
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00009
+  rotate: false
+  xy: 392, 428
+  size: 92, 82
+  orig: 128, 128
+  offset: 21, 20
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00010
+  rotate: false
+  xy: 200, 427
+  size: 96, 83
+  orig: 128, 128
+  offset: 19, 21
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00011
+  rotate: false
+  xy: 2, 427
+  size: 97, 83
+  orig: 128, 128
+  offset: 18, 23
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00012
+  rotate: false
+  xy: 101, 428
+  size: 97, 82
+  orig: 128, 128
+  offset: 17, 26
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00013
+  rotate: false
+  xy: 101, 345
+  size: 96, 81
+  orig: 128, 128
+  offset: 18, 29
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00014
+  rotate: false
+  xy: 2, 352
+  size: 95, 73
+  orig: 128, 128
+  offset: 18, 31
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00015
+  rotate: false
+  xy: 2, 275
+  size: 94, 75
+  orig: 128, 128
+  offset: 18, 31
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00016
+  rotate: false
+  xy: 298, 433
+  size: 92, 77
+  orig: 128, 128
+  offset: 19, 30
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00017
+  rotate: false
+  xy: 199, 345
+  size: 91, 80
+  orig: 128, 128
+  offset: 19, 29
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00018
+  rotate: false
+  xy: 98, 261
+  size: 89, 82
+  orig: 128, 128
+  offset: 19, 29
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00019
+  rotate: false
+  xy: 92, 188
+  size: 85, 71
+  orig: 128, 128
+  offset: 20, 31
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00020
+  rotate: false
+  xy: 361, 197
+  size: 80, 68
+  orig: 128, 128
+  offset: 21, 33
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00021
+  rotate: true
+  xy: 443, 186
+  size: 79, 67
+  orig: 128, 128
+  offset: 21, 34
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00022
+  rotate: false
+  xy: 276, 155
+  size: 78, 61
+  orig: 128, 128
+  offset: 22, 33
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00023
+  rotate: false
+  xy: 356, 132
+  size: 75, 63
+  orig: 128, 128
+  offset: 22, 33
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00024
+  rotate: false
+  xy: 255, 94
+  size: 72, 59
+  orig: 128, 128
+  offset: 24, 34
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00025
+  rotate: false
+  xy: 433, 124
+  size: 74, 60
+  orig: 128, 128
+  offset: 25, 35
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00026
+  rotate: false
+  xy: 179, 150
+  size: 74, 60
+  orig: 128, 128
+  offset: 25, 37
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00027
+  rotate: true
+  xy: 475, 284
+  size: 61, 25
+  orig: 128, 128
+  offset: 26, 73
+  index: -1
+Fx_zhiliao/Fx_zhiliao_00028
+  rotate: true
+  xy: 483, 368
+  size: 58, 23
+  orig: 128, 128
+  offset: 28, 76
+  index: -1

@@ -1,0 +1,174 @@
+
+spine_xiaoren_tanzhilang_skill.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx_feng/Fx_feng_00000
+  rotate: false
+  xy: 185, 76
+  size: 94, 105
+  orig: 128, 128
+  offset: 17, 10
+  index: -1
+Fx_feng/Fx_feng_00001
+  rotate: false
+  xy: 2, 177
+  size: 93, 108
+  orig: 128, 128
+  offset: 18, 10
+  index: -1
+Fx_feng/Fx_feng_00002
+  rotate: false
+  xy: 2, 287
+  size: 94, 109
+  orig: 128, 128
+  offset: 16, 10
+  index: -1
+Fx_feng/Fx_feng_00003
+  rotate: false
+  xy: 2, 398
+  size: 82, 111
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00004
+  rotate: false
+  xy: 86, 400
+  size: 95, 109
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00005
+  rotate: false
+  xy: 183, 183
+  size: 89, 106
+  orig: 128, 128
+  offset: 16, 10
+  index: -1
+Fx_feng/Fx_feng_00006
+  rotate: false
+  xy: 98, 291
+  size: 90, 107
+  orig: 128, 128
+  offset: 18, 10
+  index: -1
+Fx_feng/Fx_feng_00007
+  rotate: false
+  xy: 2, 67
+  size: 90, 108
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00008
+  rotate: false
+  xy: 190, 294
+  size: 87, 106
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00009
+  rotate: false
+  xy: 279, 297
+  size: 84, 104
+  orig: 128, 128
+  offset: 23, 10
+  index: -1
+Fx_feng/Fx_feng_00010
+  rotate: false
+  xy: 271, 403
+  size: 87, 106
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00011
+  rotate: false
+  xy: 94, 67
+  size: 89, 108
+  orig: 128, 128
+  offset: 19, 10
+  index: -1
+Fx_feng/Fx_feng_00012
+  rotate: false
+  xy: 97, 177
+  size: 84, 108
+  orig: 128, 128
+  offset: 22, 10
+  index: -1
+Fx_feng/Fx_feng_00013
+  rotate: false
+  xy: 183, 402
+  size: 86, 107
+  orig: 128, 128
+  offset: 22, 10
+  index: -1
+Fx_feng/Fx_feng_00014
+  rotate: false
+  xy: 274, 187
+  size: 85, 105
+  orig: 128, 128
+  offset: 23, 10
+  index: -1
+effect/skill1_2_0002
+  rotate: false
+  xy: 339, 131
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0004
+  rotate: true
+  xy: 300, 66
+  size: 57, 56
+  orig: 57, 56
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0006
+  rotate: false
+  xy: 121, 7
+  size: 61, 58
+  orig: 61, 58
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0009
+  rotate: true
+  xy: 185, 11
+  size: 63, 55
+  orig: 63, 55
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0010
+  rotate: true
+  xy: 2, 2
+  size: 63, 54
+  orig: 63, 54
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0011
+  rotate: true
+  xy: 281, 125
+  size: 60, 56
+  orig: 60, 56
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0012
+  rotate: true
+  xy: 58, 3
+  size: 62, 61
+  orig: 62, 61
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0013
+  rotate: true
+  xy: 242, 13
+  size: 61, 56
+  orig: 61, 56
+  offset: 0, 0
+  index: -1
+effect/skill1_2_0014
+  rotate: true
+  xy: 360, 442
+  size: 67, 52
+  orig: 67, 52
+  offset: 0, 0
+  index: -1

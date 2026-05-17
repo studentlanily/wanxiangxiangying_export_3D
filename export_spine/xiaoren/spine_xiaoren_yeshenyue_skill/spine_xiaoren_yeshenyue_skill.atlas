@@ -1,0 +1,13 @@
+
+spine_xiaoren_yeshenyue_skill.png
+size: 216,89
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/zidan
+  rotate: false
+  xy: 2, 2
+  size: 212, 85
+  orig: 256, 96
+  offset: 20, 3
+  index: -1

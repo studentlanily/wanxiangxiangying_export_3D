@@ -1,0 +1,48 @@
+
+spine_xiaoren_shouji_skill.png
+size: 397,397
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/FX_shouji/FX_shouji_00000
+  rotate: false
+  xy: 277, 159
+  size: 109, 109
+  orig: 256, 256
+  offset: 51, 64
+  index: -1
+images/FX_shouji/FX_shouji_00001
+  rotate: false
+  xy: 139, 91
+  size: 123, 140
+  orig: 256, 256
+  offset: 47, 51
+  index: -1
+images/FX_shouji/FX_shouji_00002
+  rotate: false
+  xy: 2, 71
+  size: 135, 160
+  orig: 256, 256
+  offset: 48, 40
+  index: -1
+images/FX_shouji/FX_shouji_00003
+  rotate: false
+  xy: 2, 233
+  size: 139, 162
+  orig: 256, 256
+  offset: 51, 37
+  index: -1
+images/FX_shouji/FX_shouji_00004
+  rotate: false
+  xy: 143, 233
+  size: 132, 162
+  orig: 256, 256
+  offset: 56, 42
+  index: -1
+images/FX_shouji/FX_shouji_00005
+  rotate: true
+  xy: 277, 270
+  size: 125, 118
+  orig: 256, 256
+  offset: 70, 40
+  index: -1

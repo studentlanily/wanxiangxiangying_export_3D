@@ -1,0 +1,97 @@
+
+spine_touxiang_sepia_mo_qian.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a11
+  rotate: true
+  xy: 473, 727
+  size: 111, 189
+  orig: 111, 189
+  offset: 0, 0
+  index: -1
+a12
+  rotate: true
+  xy: 501, 840
+  size: 175, 241
+  orig: 175, 241
+  offset: 0, 0
+  index: -1
+a13
+  rotate: false
+  xy: 664, 812
+  size: 58, 26
+  orig: 59, 26
+  offset: 1, 0
+  index: -1
+a14
+  rotate: true
+  xy: 982, 820
+  size: 59, 33
+  orig: 60, 33
+  offset: 0, 0
+  index: -1
+a2
+  rotate: true
+  xy: 2, 711
+  size: 91, 182
+  orig: 91, 182
+  offset: 0, 0
+  index: -1
+a3
+  rotate: true
+  xy: 252, 865
+  size: 150, 247
+  orig: 150, 247
+  offset: 0, 0
+  index: -1
+a4
+  rotate: true
+  xy: 252, 663
+  size: 200, 219
+  orig: 200, 219
+  offset: 0, 0
+  index: -1
+a5
+  rotate: true
+  xy: 983, 881
+  size: 65, 29
+  orig: 65, 29
+  offset: 0, 0
+  index: -1
+a6
+  rotate: true
+  xy: 983, 948
+  size: 67, 31
+  orig: 68, 31
+  offset: 0, 0
+  index: -1
+a7
+  rotate: false
+  xy: 2, 804
+  size: 248, 211
+  orig: 248, 211
+  offset: 0, 0
+  index: -1
+a8
+  rotate: true
+  xy: 664, 697
+  size: 97, 160
+  orig: 97, 160
+  offset: 0, 0
+  index: -1
+a8-1
+  rotate: true
+  xy: 744, 898
+  size: 117, 237
+  orig: 117, 237
+  offset: 0, 0
+  index: -1
+a9
+  rotate: true
+  xy: 744, 796
+  size: 100, 236
+  orig: 100, 236
+  offset: 0, 0
+  index: -1

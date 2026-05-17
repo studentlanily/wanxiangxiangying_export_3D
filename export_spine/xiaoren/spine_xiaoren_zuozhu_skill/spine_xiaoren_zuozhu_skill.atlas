@@ -1,0 +1,13 @@
+
+spine_xiaoren_zuozhu_skill.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feibiao
+  rotate: false
+  xy: 2, 2
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1

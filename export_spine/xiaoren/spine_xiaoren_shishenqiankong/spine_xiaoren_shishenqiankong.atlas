@@ -1,0 +1,181 @@
+
+spine_xiaoren_shishenqiankong.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shishen_0_1
+  rotate: false
+  xy: 488, 233
+  size: 18, 31
+  orig: 18, 31
+  offset: 0, 0
+  index: -1
+shishen_0_2
+  rotate: false
+  xy: 164, 191
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+shishen_0_3
+  rotate: true
+  xy: 25, 197
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+shishen_0_4
+  rotate: false
+  xy: 251, 192
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+shishen_1
+  rotate: true
+  xy: 462, 366
+  size: 19, 4
+  orig: 19, 4
+  offset: 0, 0
+  index: -1
+shishen_10
+  rotate: true
+  xy: 500, 418
+  size: 92, 10
+  orig: 92, 10
+  offset: 0, 0
+  index: -1
+shishen_11
+  rotate: false
+  xy: 208, 226
+  size: 95, 37
+  orig: 95, 37
+  offset: 0, 0
+  index: -1
+shishen_12
+  rotate: false
+  xy: 110, 243
+  size: 96, 30
+  orig: 96, 30
+  offset: 0, 0
+  index: -1
+shishen_13
+  rotate: true
+  xy: 488, 214
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+shishen_14
+  rotate: true
+  xy: 295, 387
+  size: 123, 171
+  orig: 123, 171
+  offset: 0, 0
+  index: -1
+shishen_15
+  rotate: false
+  xy: 295, 265
+  size: 165, 67
+  orig: 165, 67
+  offset: 0, 0
+  index: -1
+shishen_16
+  rotate: true
+  xy: 397, 230
+  size: 33, 89
+  orig: 33, 89
+  offset: 0, 0
+  index: -1
+shishen_17
+  rotate: true
+  xy: 468, 292
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+shishen_18
+  rotate: true
+  xy: 2, 198
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+shishen_19
+  rotate: true
+  xy: 397, 197
+  size: 31, 77
+  orig: 31, 77
+  offset: 0, 0
+  index: -1
+shishen_2
+  rotate: false
+  xy: 2, 260
+  size: 106, 13
+  orig: 106, 13
+  offset: 0, 0
+  index: -1
+shishen_20
+  rotate: true
+  xy: 2, 217
+  size: 41, 81
+  orig: 41, 81
+  offset: 0, 0
+  index: -1
+shishen_21
+  rotate: true
+  xy: 2, 275
+  size: 235, 291
+  orig: 235, 291
+  offset: 0, 0
+  index: -1
+shishen_3
+  rotate: false
+  xy: 206, 198
+  size: 43, 26
+  orig: 43, 26
+  offset: 0, 0
+  index: -1
+shishen_4
+  rotate: false
+  xy: 462, 266
+  size: 38, 24
+  orig: 38, 24
+  offset: 0, 0
+  index: -1
+shishen_5
+  rotate: false
+  xy: 85, 244
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+shishen_6
+  rotate: false
+  xy: 295, 334
+  size: 165, 51
+  orig: 165, 51
+  offset: 0, 0
+  index: -1
+shishen_7
+  rotate: true
+  xy: 305, 216
+  size: 47, 90
+  orig: 47, 90
+  offset: 0, 0
+  index: -1
+shishen_8
+  rotate: true
+  xy: 85, 200
+  size: 41, 77
+  orig: 41, 77
+  offset: 0, 0
+  index: -1
+shishen_9
+  rotate: true
+  xy: 468, 402
+  size: 108, 30
+  orig: 108, 30
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,13 @@
+
+spine_touxiang_heiqiyihu_niutou_hou.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+r1
+  rotate: false
+  xy: 2, 194
+  size: 686, 494
+  orig: 686, 494
+  offset: 0, 0
+  index: -1

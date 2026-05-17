@@ -1,0 +1,27 @@
+
+spine_xiaoren_sepia_skill.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heilong_1
+  rotate: true
+  xy: 2, 82
+  size: 83, 88
+  orig: 83, 88
+  offset: 0, 0
+  index: -1
+heilong_2
+  rotate: true
+  xy: 92, 124
+  size: 41, 46
+  orig: 41, 46
+  offset: 0, 0
+  index: -1
+heilong_3
+  rotate: false
+  xy: 2, 167
+  size: 223, 58
+  orig: 223, 58
+  offset: 0, 0
+  index: -1

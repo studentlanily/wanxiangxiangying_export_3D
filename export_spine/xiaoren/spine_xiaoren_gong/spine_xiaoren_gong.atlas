@@ -1,0 +1,104 @@
+
+spine_xiaoren_gong.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gong_0
+  rotate: false
+  xy: 112, 212
+  size: 47, 39
+  orig: 47, 39
+  offset: 0, 0
+  index: -1
+gong_1
+  rotate: false
+  xy: 2, 407
+  size: 257, 95
+  orig: 257, 95
+  offset: 0, 0
+  index: -1
+gong_10
+  rotate: false
+  xy: 261, 359
+  size: 190, 143
+  orig: 190, 143
+  offset: 0, 0
+  index: -1
+gong_11
+  rotate: false
+  xy: 2, 215
+  size: 54, 36
+  orig: 54, 36
+  offset: 0, 0
+  index: -1
+gong_12
+  rotate: true
+  xy: 305, 239
+  size: 58, 93
+  orig: 58, 93
+  offset: 0, 0
+  index: -1
+gong_13
+  rotate: false
+  xy: 305, 299
+  size: 121, 58
+  orig: 121, 58
+  offset: 0, 0
+  index: -1
+gong_2
+  rotate: false
+  xy: 247, 219
+  size: 56, 55
+  orig: 56, 55
+  offset: 0, 0
+  index: -1
+gong_3
+  rotate: false
+  xy: 58, 210
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+gong_4
+  rotate: true
+  xy: 453, 344
+  size: 158, 44
+  orig: 158, 44
+  offset: 0, 0
+  index: -1
+gong_5
+  rotate: false
+  xy: 173, 207
+  size: 72, 67
+  orig: 72, 67
+  offset: 0, 0
+  index: -1
+gong_6
+  rotate: false
+  xy: 428, 228
+  size: 74, 114
+  orig: 74, 114
+  offset: 0, 0
+  index: -1
+gong_7
+  rotate: false
+  xy: 173, 276
+  size: 130, 81
+  orig: 132, 81
+  offset: 0, 0
+  index: -1
+gong_8
+  rotate: false
+  xy: 2, 253
+  size: 169, 152
+  orig: 169, 152
+  offset: 0, 0
+  index: -1
+gong_9
+  rotate: false
+  xy: 173, 376
+  size: 56, 29
+  orig: 56, 29
+  offset: 0, 0
+  index: -1

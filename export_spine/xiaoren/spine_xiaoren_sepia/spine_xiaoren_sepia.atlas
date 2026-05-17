@@ -1,0 +1,286 @@
+
+spine_xiaoren_sepia.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/Fx_bao/Fx_bao_00000
+  rotate: false
+  xy: 101, 497
+  size: 41, 36
+  orig: 112, 90
+  offset: 64, 26
+  index: -1
+FX/Fx_bao/Fx_bao_00001
+  rotate: true
+  xy: 475, 507
+  size: 69, 54
+  orig: 112, 90
+  offset: 32, 17
+  index: -1
+FX/Fx_bao/Fx_bao_00002
+  rotate: false
+  xy: 786, 512
+  size: 74, 58
+  orig: 112, 90
+  offset: 19, 16
+  index: -1
+FX/Fx_bao/Fx_bao_00003
+  rotate: false
+  xy: 659, 498
+  size: 67, 59
+  orig: 112, 90
+  offset: 14, 17
+  index: -1
+FX/Fx_bao/Fx_bao_00004
+  rotate: true
+  xy: 862, 493
+  size: 60, 61
+  orig: 112, 90
+  offset: 11, 16
+  index: -1
+FX/Fx_bao/Fx_bao_00005
+  rotate: true
+  xy: 925, 500
+  size: 53, 60
+  orig: 112, 90
+  offset: 9, 16
+  index: -1
+FX/Fx_bao/Fx_bao_00006
+  rotate: false
+  xy: 728, 499
+  size: 44, 58
+  orig: 112, 90
+  offset: 8, 16
+  index: -1
+FX/Fx_bao/Fx_bao_00007
+  rotate: true
+  xy: 600, 522
+  size: 33, 53
+  orig: 112, 90
+  offset: 10, 18
+  index: -1
+FX/glow_a
+  rotate: true
+  xy: 200, 514
+  size: 100, 101
+  orig: 126, 126
+  offset: 13, 13
+  index: -1
+FX/huan_a
+  rotate: false
+  xy: 531, 557
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+FX/ren
+  rotate: false
+  xy: 390, 517
+  size: 83, 59
+  orig: 112, 90
+  offset: 10, 19
+  index: -1
+FX/yanchen
+  rotate: false
+  xy: 398, 685
+  size: 68, 37
+  orig: 90, 48
+  offset: 12, 4
+  index: -1
+sepia_0
+  rotate: true
+  xy: 659, 559
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+sepia_1
+  rotate: false
+  xy: 303, 498
+  size: 85, 78
+  orig: 85, 78
+  offset: 0, 0
+  index: -1
+sepia_10
+  rotate: false
+  xy: 433, 486
+  size: 34, 29
+  orig: 34, 29
+  offset: 0, 0
+  index: -1
+sepia_11
+  rotate: true
+  xy: 600, 493
+  size: 27, 41
+  orig: 27, 41
+  offset: 0, 0
+  index: -1
+sepia_12
+  rotate: true
+  xy: 2, 506
+  size: 27, 49
+  orig: 27, 49
+  offset: 0, 0
+  index: -1
+sepia_13
+  rotate: true
+  xy: 786, 572
+  size: 111, 68
+  orig: 111, 68
+  offset: 0, 0
+  index: -1
+sepia_14
+  rotate: true
+  xy: 390, 492
+  size: 23, 41
+  orig: 23, 41
+  offset: 0, 0
+  index: -1
+sepia_15
+  rotate: false
+  xy: 53, 507
+  size: 46, 26
+  orig: 46, 26
+  offset: 0, 0
+  index: -1
+sepia_16
+  rotate: false
+  xy: 303, 579
+  size: 59, 35
+  orig: 59, 35
+  offset: 0, 0
+  index: -1
+sepia_17
+  rotate: false
+  xy: 422, 724
+  size: 29, 82
+  orig: 29, 82
+  offset: 0, 0
+  index: -1
+sepia_18
+  rotate: true
+  xy: 979, 793
+  size: 105, 39
+  orig: 105, 39
+  offset: 0, 0
+  index: -1
+sepia_19
+  rotate: true
+  xy: 979, 900
+  size: 121, 39
+  orig: 121, 39
+  offset: 0, 0
+  index: -1
+sepia_2
+  rotate: true
+  xy: 319, 734
+  size: 15, 101
+  orig: 15, 101
+  offset: 0, 0
+  index: -1
+sepia_20
+  rotate: true
+  xy: 2, 975
+  size: 46, 465
+  orig: 46, 465
+  offset: 0, 0
+  index: -1
+sepia_21
+  rotate: true
+  xy: 531, 492
+  size: 63, 67
+  orig: 63, 67
+  offset: 0, 0
+  index: -1
+sepia_22
+  rotate: true
+  xy: 873, 555
+  size: 176, 139
+  orig: 176, 139
+  offset: 0, 0
+  index: -1
+sepia_23
+  rotate: true
+  xy: 2, 535
+  size: 162, 196
+  orig: 162, 196
+  offset: 0, 0
+  index: -1
+sepia_24
+  rotate: false
+  xy: 319, 751
+  size: 84, 222
+  orig: 84, 222
+  offset: 0, 0
+  index: -1
+sepia_25
+  rotate: true
+  xy: 873, 733
+  size: 288, 104
+  orig: 288, 104
+  offset: 0, 0
+  index: -1
+sepia_26
+  rotate: false
+  xy: 2, 699
+  size: 315, 274
+  orig: 315, 274
+  offset: 0, 0
+  index: -1
+sepia_27
+  rotate: true
+  xy: 469, 685
+  size: 336, 402
+  orig: 336, 402
+  offset: 0, 0
+  index: -1
+sepia_3
+  rotate: true
+  xy: 144, 500
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+sepia_4
+  rotate: true
+  xy: 200, 616
+  size: 81, 178
+  orig: 81, 178
+  offset: 0, 0
+  index: -1
+sepia_5
+  rotate: false
+  xy: 380, 578
+  size: 149, 105
+  orig: 149, 105
+  offset: 0, 0
+  index: -1
+sepia_6
+  rotate: false
+  xy: 405, 808
+  size: 54, 165
+  orig: 54, 165
+  offset: 0, 0
+  index: -1
+sepia_7
+  rotate: false
+  xy: 987, 506
+  size: 34, 47
+  orig: 34, 47
+  offset: 0, 0
+  index: -1
+sepia_8
+  rotate: true
+  xy: 319, 705
+  size: 27, 77
+  orig: 27, 77
+  offset: 0, 0
+  index: -1
+sepia_9
+  rotate: true
+  xy: 979, 736
+  size: 55, 34
+  orig: 55, 34
+  offset: 0, 0
+  index: -1

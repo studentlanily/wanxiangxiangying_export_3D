@@ -1,0 +1,34 @@
+
+spine_wenquan_hou_xiao.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hou_xiao_1
+  rotate: false
+  xy: 160, 167
+  size: 242, 326
+  orig: 242, 326
+  offset: 0, 0
+  index: -1
+hou_xiao_2
+  rotate: true
+  xy: 2, 106
+  size: 387, 156
+  orig: 387, 156
+  offset: 0, 0
+  index: -1
+hou_xiao_3
+  rotate: true
+  xy: 2, 2
+  size: 102, 366
+  orig: 102, 366
+  offset: 0, 0
+  index: -1
+hou_xiao_4
+  rotate: false
+  xy: 2, 495
+  size: 400, 466
+  orig: 400, 468
+  offset: 0, 1
+  index: -1

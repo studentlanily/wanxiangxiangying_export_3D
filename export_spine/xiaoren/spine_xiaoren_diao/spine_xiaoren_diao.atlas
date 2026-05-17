@@ -1,0 +1,188 @@
+
+spine_xiaoren_diao.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aodi_0
+  rotate: true
+  xy: 195, 357
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+aodi_1
+  rotate: false
+  xy: 201, 172
+  size: 73, 43
+  orig: 73, 43
+  offset: 0, 0
+  index: -1
+aodi_10
+  rotate: false
+  xy: 195, 328
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+aodi_11
+  rotate: false
+  xy: 195, 158
+  size: 21, 8
+  orig: 21, 8
+  offset: 0, 0
+  index: -1
+aodi_12
+  rotate: false
+  xy: 2, 2
+  size: 116, 146
+  orig: 116, 146
+  offset: 0, 0
+  index: -1
+aodi_13
+  rotate: false
+  xy: 216, 362
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+aodi_14
+  rotate: true
+  xy: 218, 77
+  size: 26, 62
+  orig: 26, 62
+  offset: 0, 0
+  index: -1
+aodi_15
+  rotate: true
+  xy: 120, 2
+  size: 14, 30
+  orig: 14, 30
+  offset: 0, 0
+  index: -1
+aodi_16
+  rotate: true
+  xy: 127, 210
+  size: 99, 42
+  orig: 99, 42
+  offset: 0, 0
+  index: -1
+aodi_17
+  rotate: true
+  xy: 210, 3
+  size: 61, 76
+  orig: 61, 76
+  offset: 0, 0
+  index: -1
+aodi_18
+  rotate: false
+  xy: 183, 217
+  size: 50, 92
+  orig: 50, 92
+  offset: 0, 0
+  index: -1
+aodi_19
+  rotate: false
+  xy: 195, 450
+  size: 28, 60
+  orig: 28, 60
+  offset: 0, 0
+  index: -1
+aodi_2
+  rotate: false
+  xy: 218, 105
+  size: 62, 65
+  orig: 62, 65
+  offset: 0, 0
+  index: -1
+aodi_20
+  rotate: false
+  xy: 120, 57
+  size: 61, 92
+  orig: 61, 92
+  offset: 0, 0
+  index: -1
+aodi_21
+  rotate: true
+  xy: 120, 18
+  size: 37, 88
+  orig: 37, 88
+  offset: 0, 0
+  index: -1
+aodi_22
+  rotate: false
+  xy: 247, 467
+  size: 37, 43
+  orig: 37, 43
+  offset: 0, 0
+  index: -1
+aodi_23
+  rotate: false
+  xy: 225, 466
+  size: 20, 44
+  orig: 20, 44
+  offset: 0, 0
+  index: -1
+aodi_24
+  rotate: true
+  xy: 218, 333
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+aodi_25
+  rotate: false
+  xy: 2, 311
+  size: 191, 199
+  orig: 191, 199
+  offset: 0, 0
+  index: -1
+aodi_3
+  rotate: true
+  xy: 2, 150
+  size: 159, 87
+  orig: 159, 87
+  offset: 0, 0
+  index: -1
+aodi_4
+  rotate: false
+  xy: 195, 391
+  size: 54, 57
+  orig: 54, 57
+  offset: 0, 0
+  index: -1
+aodi_5
+  rotate: true
+  xy: 91, 151
+  size: 15, 102
+  orig: 15, 102
+  offset: 0, 0
+  index: -1
+aodi_6
+  rotate: true
+  xy: 171, 217
+  size: 92, 10
+  orig: 92, 10
+  offset: 0, 0
+  index: -1
+aodi_7
+  rotate: false
+  xy: 91, 168
+  size: 108, 30
+  orig: 108, 30
+  offset: 0, 0
+  index: -1
+aodi_8
+  rotate: true
+  xy: 183, 66
+  size: 83, 33
+  orig: 83, 33
+  offset: 0, 0
+  index: -1
+aodi_9
+  rotate: true
+  xy: 91, 200
+  size: 109, 34
+  orig: 109, 34
+  offset: 0, 0
+  index: -1

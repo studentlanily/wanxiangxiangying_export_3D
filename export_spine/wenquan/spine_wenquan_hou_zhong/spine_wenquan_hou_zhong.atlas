@@ -1,0 +1,34 @@
+
+spine_wenquan_hou_zhong.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hou_zhong_1
+  rotate: true
+  xy: 470, 563
+  size: 240, 372
+  orig: 240, 372
+  offset: 0, 0
+  index: -1
+hou_zhong_2
+  rotate: false
+  xy: 470, 805
+  size: 387, 156
+  orig: 387, 156
+  offset: 0, 0
+  index: -1
+hou_zhong_3
+  rotate: false
+  xy: 859, 595
+  size: 102, 366
+  orig: 102, 366
+  offset: 0, 0
+  index: -1
+hou_zhong_4
+  rotate: true
+  xy: 2, 561
+  size: 400, 466
+  orig: 400, 468
+  offset: 0, 1
+  index: -1

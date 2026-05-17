@@ -1,0 +1,13 @@
+
+spine_touxiang_sepia_mo_hou.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 2, 35
+  size: 714, 681
+  orig: 714, 681
+  offset: 0, 0
+  index: -1

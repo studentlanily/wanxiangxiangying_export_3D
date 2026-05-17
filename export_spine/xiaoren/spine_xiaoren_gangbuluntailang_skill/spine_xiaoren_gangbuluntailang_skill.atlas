@@ -1,0 +1,20 @@
+
+spine_xiaoren_gangbuluntailang_skill.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinbi
+  rotate: true
+  xy: 2, 2
+  size: 61, 62
+  orig: 90, 90
+  offset: 15, 14
+  index: -1
+star
+  rotate: false
+  xy: 2, 65
+  size: 70, 70
+  orig: 90, 90
+  offset: 10, 10
+  index: -1

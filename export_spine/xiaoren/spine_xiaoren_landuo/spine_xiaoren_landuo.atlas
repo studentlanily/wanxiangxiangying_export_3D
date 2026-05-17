@@ -1,0 +1,244 @@
+
+spine_xiaoren_landuo.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+landuo_0
+  rotate: false
+  xy: 220, 844
+  size: 27, 115
+  orig: 27, 115
+  offset: 0, 0
+  index: -1
+landuo_1
+  rotate: true
+  xy: 718, 717
+  size: 88, 165
+  orig: 88, 165
+  offset: 0, 0
+  index: -1
+landuo_10
+  rotate: true
+  xy: 1007, 999
+  size: 22, 6
+  orig: 22, 6
+  offset: 0, 0
+  index: -1
+landuo_11
+  rotate: true
+  xy: 952, 810
+  size: 25, 56
+  orig: 25, 56
+  offset: 0, 0
+  index: -1
+landuo_12
+  rotate: false
+  xy: 801, 661
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+landuo_13
+  rotate: false
+  xy: 463, 777
+  size: 40, 24
+  orig: 40, 24
+  offset: 0, 0
+  index: -1
+landuo_14
+  rotate: true
+  xy: 320, 657
+  size: 82, 117
+  orig: 82, 117
+  offset: 0, 0
+  index: -1
+landuo_15
+  rotate: true
+  xy: 175, 731
+  size: 70, 143
+  orig: 70, 143
+  offset: 0, 0
+  index: -1
+landuo_16
+  rotate: false
+  xy: 2, 961
+  size: 250, 60
+  orig: 250, 60
+  offset: 0, 0
+  index: -1
+landuo_17
+  rotate: true
+  xy: 95, 678
+  size: 37, 75
+  orig: 37, 75
+  offset: 0, 0
+  index: -1
+landuo_18
+  rotate: true
+  xy: 172, 679
+  size: 32, 58
+  orig: 32, 58
+  offset: 0, 0
+  index: -1
+landuo_19
+  rotate: false
+  xy: 175, 806
+  size: 74, 30
+  orig: 74, 30
+  offset: 0, 0
+  index: -1
+landuo_2
+  rotate: false
+  xy: 175, 713
+  size: 91, 16
+  orig: 91, 16
+  offset: 0, 0
+  index: -1
+landuo_20
+  rotate: true
+  xy: 1007, 985
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+landuo_21
+  rotate: true
+  xy: 439, 695
+  size: 44, 22
+  orig: 44, 22
+  offset: 0, 0
+  index: -1
+landuo_22
+  rotate: false
+  xy: 885, 677
+  size: 135, 128
+  orig: 135, 128
+  offset: 0, 0
+  index: -1
+landuo_23
+  rotate: true
+  xy: 603, 703
+  size: 60, 104
+  orig: 60, 104
+  offset: 0, 0
+  index: -1
+landuo_24
+  rotate: false
+  xy: 801, 686
+  size: 60, 29
+  orig: 60, 29
+  offset: 0, 0
+  index: -1
+landuo_25
+  rotate: true
+  xy: 952, 837
+  size: 184, 53
+  orig: 184, 53
+  offset: 0, 0
+  index: -1
+landuo_26
+  rotate: true
+  xy: 729, 807
+  size: 214, 221
+  orig: 214, 221
+  offset: 0, 0
+  index: -1
+landuo_27
+  rotate: true
+  xy: 505, 891
+  size: 130, 222
+  orig: 130, 222
+  offset: 0, 0
+  index: -1
+landuo_28
+  rotate: true
+  xy: 463, 678
+  size: 85, 138
+  orig: 85, 138
+  offset: 0, 0
+  index: -1
+landuo_29
+  rotate: false
+  xy: 709, 679
+  size: 90, 36
+  orig: 90, 36
+  offset: 0, 0
+  index: -1
+landuo_3
+  rotate: false
+  xy: 603, 669
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+landuo_30
+  rotate: true
+  xy: 2, 838
+  size: 121, 216
+  orig: 121, 216
+  offset: 0, 0
+  index: -1
+landuo_31
+  rotate: true
+  xy: 505, 765
+  size: 124, 211
+  orig: 124, 211
+  offset: 0, 0
+  index: -1
+landuo_32
+  rotate: true
+  xy: 254, 803
+  size: 218, 249
+  orig: 218, 249
+  offset: 0, 0
+  index: -1
+landuo_33
+  rotate: true
+  xy: 2, 717
+  size: 119, 171
+  orig: 119, 171
+  offset: 0, 0
+  index: -1
+landuo_4
+  rotate: true
+  xy: 232, 675
+  size: 26, 47
+  orig: 26, 47
+  offset: 0, 0
+  index: -1
+landuo_5
+  rotate: true
+  xy: 2, 681
+  size: 34, 91
+  orig: 34, 91
+  offset: 0, 0
+  index: -1
+landuo_6
+  rotate: true
+  xy: 647, 675
+  size: 26, 41
+  orig: 26, 41
+  offset: 0, 0
+  index: -1
+landuo_7
+  rotate: false
+  xy: 281, 660
+  size: 26, 41
+  orig: 26, 41
+  offset: 0, 0
+  index: -1
+landuo_8
+  rotate: true
+  xy: 268, 703
+  size: 26, 48
+  orig: 26, 48
+  offset: 0, 0
+  index: -1
+landuo_9
+  rotate: false
+  xy: 320, 741
+  size: 141, 60
+  orig: 141, 60
+  offset: 0, 0
+  index: -1

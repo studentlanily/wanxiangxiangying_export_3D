@@ -1,0 +1,167 @@
+
+spine_xiaoren_zuozhu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sasuke_0
+  rotate: true
+  xy: 424, 264
+  size: 17, 5
+  orig: 17, 5
+  offset: 0, 0
+  index: -1
+sasuke_1
+  rotate: true
+  xy: 169, 298
+  size: 69, 17
+  orig: 69, 17
+  offset: 0, 0
+  index: -1
+sasuke_10
+  rotate: false
+  xy: 349, 368
+  size: 152, 141
+  orig: 152, 141
+  offset: 0, 0
+  index: -1
+sasuke_11
+  rotate: true
+  xy: 435, 262
+  size: 104, 68
+  orig: 104, 141
+  offset: 0, 73
+  index: -1
+sasuke_12
+  rotate: false
+  xy: 189, 382
+  size: 158, 127
+  orig: 158, 127
+  offset: 0, 0
+  index: -1
+sasuke_13
+  rotate: false
+  xy: 36, 222
+  size: 22, 17
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+sasuke_14
+  rotate: false
+  xy: 148, 241
+  size: 19, 67
+  orig: 19, 67
+  offset: 0, 0
+  index: -1
+sasuke_15
+  rotate: false
+  xy: 169, 240
+  size: 14, 56
+  orig: 14, 56
+  offset: 0, 0
+  index: -1
+sasuke_16
+  rotate: true
+  xy: 52, 241
+  size: 45, 17
+  orig: 45, 17
+  offset: 0, 0
+  index: -1
+sasuke_17
+  rotate: false
+  xy: 2, 288
+  size: 72, 40
+  orig: 72, 40
+  offset: 0, 0
+  index: -1
+sasuke_18
+  rotate: false
+  xy: 325, 298
+  size: 104, 33
+  orig: 104, 33
+  offset: 0, 0
+  index: -1
+sasuke_19
+  rotate: true
+  xy: 325, 249
+  size: 32, 97
+  orig: 32, 97
+  offset: 0, 0
+  index: -1
+sasuke_2
+  rotate: false
+  xy: 2, 252
+  size: 48, 34
+  orig: 48, 34
+  offset: 0, 0
+  index: -1
+sasuke_20
+  rotate: true
+  xy: 76, 246
+  size: 62, 70
+  orig: 62, 70
+  offset: 0, 0
+  index: -1
+sasuke_21
+  rotate: true
+  xy: 71, 229
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+sasuke_22
+  rotate: true
+  xy: 89, 310
+  size: 57, 78
+  orig: 57, 78
+  offset: 0, 0
+  index: -1
+sasuke_3
+  rotate: false
+  xy: 2, 369
+  size: 185, 140
+  orig: 185, 140
+  offset: 0, 0
+  index: -1
+sasuke_4
+  rotate: false
+  xy: 325, 283
+  size: 101, 13
+  orig: 101, 13
+  offset: 0, 0
+  index: -1
+sasuke_5
+  rotate: false
+  xy: 325, 333
+  size: 108, 33
+  orig: 108, 33
+  offset: 0, 0
+  index: -1
+sasuke_6
+  rotate: false
+  xy: 424, 228
+  size: 85, 32
+  orig: 85, 32
+  offset: 0, 0
+  index: -1
+sasuke_7
+  rotate: false
+  xy: 2, 227
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+sasuke_8
+  rotate: false
+  xy: 189, 263
+  size: 134, 117
+  orig: 134, 117
+  offset: 0, 0
+  index: -1
+sasuke_9
+  rotate: true
+  xy: 2, 330
+  size: 37, 85
+  orig: 37, 85
+  offset: 0, 0
+  index: -1

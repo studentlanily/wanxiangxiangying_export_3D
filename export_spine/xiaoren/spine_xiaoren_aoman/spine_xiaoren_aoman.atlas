@@ -1,0 +1,244 @@
+
+spine_xiaoren_aoman.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sepia_aoman_0
+  rotate: true
+  xy: 326, 118
+  size: 49, 96
+  orig: 49, 96
+  offset: 0, 0
+  index: -1
+sepia_aoman_1
+  rotate: true
+  xy: 2, 134
+  size: 36, 97
+  orig: 36, 97
+  offset: 0, 0
+  index: -1
+sepia_aoman_10
+  rotate: true
+  xy: 495, 477
+  size: 29, 8
+  orig: 29, 8
+  offset: 0, 0
+  index: -1
+sepia_aoman_11
+  rotate: true
+  xy: 488, 295
+  size: 95, 18
+  orig: 95, 18
+  offset: 0, 0
+  index: -1
+sepia_aoman_12
+  rotate: true
+  xy: 462, 392
+  size: 114, 31
+  orig: 114, 31
+  offset: 0, 0
+  index: -1
+sepia_aoman_13
+  rotate: false
+  xy: 2, 172
+  size: 128, 112
+  orig: 128, 112
+  offset: 0, 0
+  index: -1
+sepia_aoman_14
+  rotate: false
+  xy: 210, 46
+  size: 53, 26
+  orig: 53, 26
+  offset: 0, 0
+  index: -1
+sepia_aoman_15
+  rotate: false
+  xy: 386, 213
+  size: 100, 139
+  orig: 100, 139
+  offset: 0, 0
+  index: -1
+sepia_aoman_16
+  rotate: false
+  xy: 2, 105
+  size: 76, 27
+  orig: 76, 27
+  offset: 0, 0
+  index: -1
+sepia_aoman_17
+  rotate: false
+  xy: 151, 43
+  size: 57, 29
+  orig: 57, 29
+  offset: 0, 0
+  index: -1
+sepia_aoman_18
+  rotate: false
+  xy: 282, 53
+  size: 69, 29
+  orig: 69, 29
+  offset: 0, 0
+  index: -1
+sepia_aoman_19
+  rotate: false
+  xy: 424, 59
+  size: 74, 58
+  orig: 74, 58
+  offset: 0, 0
+  index: -1
+sepia_aoman_2
+  rotate: true
+  xy: 291, 354
+  size: 152, 169
+  orig: 152, 169
+  offset: 0, 0
+  index: -1
+sepia_aoman_20
+  rotate: false
+  xy: 282, 84
+  size: 74, 32
+  orig: 74, 32
+  offset: 0, 0
+  index: -1
+sepia_aoman_21
+  rotate: true
+  xy: 458, 31
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+sepia_aoman_22
+  rotate: true
+  xy: 326, 221
+  size: 20, 54
+  orig: 20, 54
+  offset: 0, 0
+  index: -1
+sepia_aoman_23
+  rotate: true
+  xy: 433, 119
+  size: 92, 52
+  orig: 92, 52
+  offset: 0, 0
+  index: -1
+sepia_aoman_24
+  rotate: true
+  xy: 228, 355
+  size: 30, 58
+  orig: 30, 58
+  offset: 0, 0
+  index: -1
+sepia_aoman_25
+  rotate: true
+  xy: 2, 387
+  size: 119, 287
+  orig: 119, 287
+  offset: 0, 0
+  index: -1
+sepia_aoman_26
+  rotate: true
+  xy: 2, 75
+  size: 28, 73
+  orig: 28, 73
+  offset: 0, 0
+  index: -1
+sepia_aoman_27
+  rotate: false
+  xy: 132, 163
+  size: 80, 121
+  orig: 80, 121
+  offset: 0, 0
+  index: -1
+sepia_aoman_28
+  rotate: false
+  xy: 101, 84
+  size: 78, 49
+  orig: 78, 49
+  offset: 0, 0
+  index: -1
+sepia_aoman_29
+  rotate: false
+  xy: 214, 144
+  size: 110, 97
+  orig: 110, 97
+  offset: 0, 0
+  index: -1
+sepia_aoman_3
+  rotate: false
+  xy: 423, 30
+  size: 33, 27
+  orig: 33, 27
+  offset: 0, 0
+  index: -1
+sepia_aoman_30
+  rotate: true
+  xy: 77, 44
+  size: 38, 72
+  orig: 39, 72
+  offset: 0, 0
+  index: -1
+sepia_aoman_31
+  rotate: false
+  xy: 2, 286
+  size: 224, 99
+  orig: 224, 99
+  offset: 0, 0
+  index: -1
+sepia_aoman_32
+  rotate: false
+  xy: 101, 135
+  size: 90, 26
+  orig: 90, 27
+  offset: 0, 0
+  index: -1
+sepia_aoman_33
+  rotate: true
+  xy: 193, 74
+  size: 68, 87
+  orig: 68, 87
+  offset: 0, 0
+  index: -1
+sepia_aoman_4
+  rotate: true
+  xy: 2, 38
+  size: 35, 57
+  orig: 35, 57
+  offset: 0, 0
+  index: -1
+sepia_aoman_5
+  rotate: true
+  xy: 488, 222
+  size: 71, 16
+  orig: 71, 16
+  offset: 0, 0
+  index: -1
+sepia_aoman_6
+  rotate: true
+  xy: 358, 86
+  size: 30, 64
+  orig: 30, 64
+  offset: 0, 0
+  index: -1
+sepia_aoman_7
+  rotate: true
+  xy: 228, 243
+  size: 109, 156
+  orig: 109, 156
+  offset: 0, 0
+  index: -1
+sepia_aoman_8
+  rotate: false
+  xy: 326, 169
+  size: 105, 42
+  orig: 105, 42
+  offset: 0, 0
+  index: -1
+sepia_aoman_9
+  rotate: false
+  xy: 353, 48
+  size: 68, 34
+  orig: 68, 34
+  offset: 0, 0
+  index: -1

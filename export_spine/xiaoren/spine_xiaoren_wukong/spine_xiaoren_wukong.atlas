@@ -1,0 +1,195 @@
+
+spine_xiaoren_wukong.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/BO
+  rotate: false
+  xy: 421, 253
+  size: 84, 84
+  orig: 112, 112
+  offset: 14, 14
+  index: -1
+wukong_0
+  rotate: true
+  xy: 500, 366
+  size: 19, 6
+  orig: 19, 6
+  offset: 0, 0
+  index: -1
+wukong_1
+  rotate: true
+  xy: 239, 331
+  size: 22, 92
+  orig: 22, 92
+  offset: 0, 0
+  index: -1
+wukong_10
+  rotate: true
+  xy: 379, 374
+  size: 136, 117
+  orig: 136, 117
+  offset: 0, 0
+  index: -1
+wukong_11
+  rotate: false
+  xy: 2, 317
+  size: 125, 60
+  orig: 125, 60
+  offset: 0, 0
+  index: -1
+wukong_12
+  rotate: false
+  xy: 2, 379
+  size: 233, 131
+  orig: 233, 131
+  offset: 0, 0
+  index: -1
+wukong_13
+  rotate: false
+  xy: 270, 259
+  size: 41, 22
+  orig: 41, 22
+  offset: 0, 0
+  index: -1
+wukong_14
+  rotate: true
+  xy: 326, 259
+  size: 25, 44
+  orig: 25, 44
+  offset: 0, 0
+  index: -1
+wukong_15
+  rotate: true
+  xy: 300, 283
+  size: 46, 24
+  orig: 46, 24
+  offset: 0, 0
+  index: -1
+wukong_16
+  rotate: false
+  xy: 152, 252
+  size: 39, 21
+  orig: 39, 21
+  offset: 0, 0
+  index: -1
+wukong_17
+  rotate: false
+  xy: 80, 253
+  size: 35, 18
+  orig: 35, 18
+  offset: 0, 0
+  index: -1
+wukong_18
+  rotate: true
+  xy: 152, 275
+  size: 37, 63
+  orig: 38, 63
+  offset: 1, 0
+  index: -1
+wukong_19
+  rotate: true
+  xy: 117, 257
+  size: 14, 31
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+wukong_2
+  rotate: true
+  xy: 222, 287
+  size: 42, 76
+  orig: 42, 76
+  offset: 0, 0
+  index: -1
+wukong_20
+  rotate: false
+  xy: 498, 387
+  size: 12, 29
+  orig: 12, 29
+  offset: 0, 0
+  index: -1
+wukong_21
+  rotate: false
+  xy: 2, 250
+  size: 76, 65
+  orig: 76, 65
+  offset: 0, 0
+  index: -1
+wukong_22
+  rotate: false
+  xy: 217, 239
+  size: 51, 46
+  orig: 51, 46
+  offset: 0, 0
+  index: -1
+wukong_23
+  rotate: true
+  xy: 129, 314
+  size: 29, 91
+  orig: 29, 91
+  offset: 0, 0
+  index: -1
+wukong_24
+  rotate: true
+  xy: 440, 343
+  size: 29, 58
+  orig: 29, 58
+  offset: 0, 0
+  index: -1
+wukong_25
+  rotate: true
+  xy: 372, 263
+  size: 21, 44
+  orig: 21, 44
+  offset: 0, 0
+  index: -1
+wukong_3
+  rotate: false
+  xy: 80, 273
+  size: 70, 39
+  orig: 70, 39
+  offset: 0, 0
+  index: -1
+wukong_4
+  rotate: false
+  xy: 333, 286
+  size: 86, 51
+  orig: 86, 51
+  offset: 0, 0
+  index: -1
+wukong_5
+  rotate: false
+  xy: 237, 376
+  size: 140, 134
+  orig: 140, 134
+  offset: 0, 0
+  index: -1
+wukong_6
+  rotate: true
+  xy: 239, 355
+  size: 19, 101
+  orig: 19, 101
+  offset: 0, 0
+  index: -1
+wukong_7
+  rotate: true
+  xy: 129, 345
+  size: 29, 108
+  orig: 29, 108
+  offset: 0, 0
+  index: -1
+wukong_8
+  rotate: false
+  xy: 498, 418
+  size: 11, 92
+  orig: 11, 92
+  offset: 0, 0
+  index: -1
+wukong_9
+  rotate: true
+  xy: 342, 339
+  size: 33, 96
+  orig: 33, 96
+  offset: 0, 0
+  index: -1

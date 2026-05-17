@@ -1,0 +1,356 @@
+
+spine_xiaoren_jidu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jidu_0
+  rotate: true
+  xy: 119, 307
+  size: 30, 14
+  orig: 30, 14
+  offset: 0, 0
+  index: -1
+jidu_1
+  rotate: false
+  xy: 129, 110
+  size: 49, 21
+  orig: 49, 21
+  offset: 0, 0
+  index: -1
+jidu_10
+  rotate: false
+  xy: 2, 92
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+jidu_11
+  rotate: false
+  xy: 220, 98
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+jidu_12
+  rotate: false
+  xy: 313, 260
+  size: 122, 112
+  orig: 122, 112
+  offset: 0, 0
+  index: -1
+jidu_13
+  rotate: false
+  xy: 48, 104
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+jidu_14
+  rotate: false
+  xy: 30, 102
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+jidu_15
+  rotate: true
+  xy: 358, 91
+  size: 34, 49
+  orig: 34, 49
+  offset: 0, 0
+  index: -1
+jidu_16
+  rotate: true
+  xy: 378, 233
+  size: 25, 83
+  orig: 25, 83
+  offset: 0, 0
+  index: -1
+jidu_17
+  rotate: false
+  xy: 326, 413
+  size: 148, 37
+  orig: 148, 37
+  offset: 0, 0
+  index: -1
+jidu_18
+  rotate: false
+  xy: 468, 233
+  size: 41, 98
+  orig: 41, 98
+  offset: 0, 0
+  index: -1
+jidu_19
+  rotate: false
+  xy: 378, 202
+  size: 98, 29
+  orig: 98, 29
+  offset: 0, 0
+  index: -1
+jidu_2
+  rotate: true
+  xy: 326, 452
+  size: 58, 149
+  orig: 58, 149
+  offset: 0, 0
+  index: -1
+jidu_20
+  rotate: false
+  xy: 326, 374
+  size: 147, 37
+  orig: 147, 37
+  offset: 0, 0
+  index: -1
+jidu_21
+  rotate: true
+  xy: 216, 125
+  size: 36, 80
+  orig: 36, 80
+  offset: 0, 0
+  index: -1
+jidu_22
+  rotate: true
+  xy: 476, 333
+  size: 117, 34
+  orig: 117, 34
+  offset: 0, 0
+  index: -1
+jidu_23
+  rotate: true
+  xy: 136, 269
+  size: 107, 27
+  orig: 107, 27
+  offset: 0, 0
+  index: -1
+jidu_24
+  rotate: false
+  xy: 378, 155
+  size: 87, 45
+  orig: 87, 45
+  offset: 0, 0
+  index: -1
+jidu_25
+  rotate: false
+  xy: 216, 198
+  size: 54, 28
+  orig: 54, 28
+  offset: 0, 0
+  index: -1
+jidu_26
+  rotate: false
+  xy: 180, 100
+  size: 38, 23
+  orig: 38, 23
+  offset: 0, 0
+  index: -1
+jidu_27
+  rotate: true
+  xy: 77, 110
+  size: 21, 50
+  orig: 21, 50
+  offset: 0, 0
+  index: -1
+jidu_28
+  rotate: false
+  xy: 257, 101
+  size: 35, 22
+  orig: 35, 22
+  offset: 0, 0
+  index: -1
+jidu_29
+  rotate: true
+  xy: 303, 118
+  size: 74, 53
+  orig: 74, 53
+  offset: 0, 0
+  index: -1
+jidu_3
+  rotate: false
+  xy: 171, 270
+  size: 140, 109
+  orig: 140, 109
+  offset: 0, 0
+  index: -1
+jidu_30
+  rotate: true
+  xy: 477, 452
+  size: 58, 21
+  orig: 58, 21
+  offset: 0, 0
+  index: -1
+jidu_31
+  rotate: true
+  xy: 119, 284
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+jidu_32
+  rotate: true
+  xy: 119, 232
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+jidu_33
+  rotate: true
+  xy: 142, 232
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+jidu_34
+  rotate: false
+  xy: 358, 157
+  size: 18, 13
+  orig: 18, 13
+  offset: 0, 0
+  index: -1
+jidu_35
+  rotate: true
+  xy: 358, 172
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+jidu_36
+  rotate: true
+  xy: 409, 106
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+jidu_37
+  rotate: true
+  xy: 119, 133
+  size: 93, 95
+  orig: 93, 95
+  offset: 0, 0
+  index: -1
+jidu_38
+  rotate: false
+  xy: 216, 163
+  size: 85, 29
+  orig: 85, 29
+  offset: 0, 0
+  index: -1
+jidu_39
+  rotate: true
+  xy: 2, 339
+  size: 37, 132
+  orig: 37, 132
+  offset: 0, 0
+  index: -1
+jidu_4
+  rotate: false
+  xy: 2, 156
+  size: 85, 36
+  orig: 85, 36
+  offset: 0, 0
+  index: -1
+jidu_40
+  rotate: true
+  xy: 478, 155
+  size: 76, 32
+  orig: 76, 32
+  offset: 0, 0
+  index: -1
+jidu_41
+  rotate: true
+  xy: 2, 120
+  size: 34, 73
+  orig: 34, 73
+  offset: 0, 0
+  index: -1
+jidu_42
+  rotate: true
+  xy: 165, 228
+  size: 40, 105
+  orig: 40, 105
+  offset: 0, 0
+  index: -1
+jidu_43
+  rotate: true
+  xy: 437, 267
+  size: 105, 29
+  orig: 105, 29
+  offset: 0, 0
+  index: -1
+jidu_44
+  rotate: true
+  xy: 2, 305
+  size: 32, 115
+  orig: 32, 115
+  offset: 0, 0
+  index: -1
+jidu_45
+  rotate: true
+  xy: 358, 127
+  size: 26, 69
+  orig: 26, 69
+  offset: 0, 0
+  index: -1
+jidu_46
+  rotate: true
+  xy: 171, 381
+  size: 129, 153
+  orig: 129, 153
+  offset: 0, 0
+  index: -1
+jidu_47
+  rotate: false
+  xy: 429, 102
+  size: 67, 51
+  orig: 67, 51
+  offset: 0, 0
+  index: -1
+jidu_48
+  rotate: false
+  xy: 2, 194
+  size: 115, 109
+  orig: 115, 109
+  offset: 0, 0
+  index: -1
+jidu_49
+  rotate: true
+  xy: 2, 378
+  size: 132, 167
+  orig: 132, 167
+  offset: 0, 0
+  index: -1
+jidu_5
+  rotate: true
+  xy: 272, 194
+  size: 64, 104
+  orig: 64, 104
+  offset: 0, 0
+  index: -1
+jidu_6
+  rotate: false
+  xy: 119, 248
+  size: 43, 19
+  orig: 43, 19
+  offset: 0, 0
+  index: -1
+jidu_7
+  rotate: false
+  xy: 500, 462
+  size: 8, 48
+  orig: 8, 48
+  offset: 0, 0
+  index: -1
+jidu_8
+  rotate: true
+  xy: 165, 354
+  size: 22, 4
+  orig: 22, 4
+  offset: 0, 0
+  index: -1
+jidu_9
+  rotate: true
+  xy: 89, 142
+  size: 50, 28
+  orig: 50, 28
+  offset: 0, 0
+  index: -1

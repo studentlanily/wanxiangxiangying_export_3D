@@ -1,0 +1,90 @@
+
+spine_xiaoren_yu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yu_0
+  rotate: true
+  xy: 164, 324
+  size: 66, 116
+  orig: 66, 116
+  offset: 0, 0
+  index: -1
+yu_1
+  rotate: true
+  xy: 266, 267
+  size: 43, 64
+  orig: 43, 64
+  offset: 0, 0
+  index: -1
+yu_10
+  rotate: false
+  xy: 326, 312
+  size: 121, 104
+  orig: 121, 104
+  offset: 0, 0
+  index: -1
+yu_2_1
+  rotate: false
+  xy: 191, 278
+  size: 73, 44
+  orig: 73, 44
+  offset: 0, 0
+  index: -1
+yu_2_2
+  rotate: true
+  xy: 449, 318
+  size: 83, 59
+  orig: 83, 59
+  offset: 0, 0
+  index: -1
+yu_3
+  rotate: false
+  xy: 103, 247
+  size: 86, 75
+  orig: 86, 75
+  offset: 0, 0
+  index: -1
+yu_4
+  rotate: true
+  xy: 282, 329
+  size: 61, 27
+  orig: 61, 27
+  offset: 0, 0
+  index: -1
+yu_5
+  rotate: true
+  xy: 2, 352
+  size: 158, 160
+  orig: 158, 160
+  offset: 0, 0
+  index: -1
+yu_6
+  rotate: false
+  xy: 456, 403
+  size: 54, 107
+  orig: 54, 107
+  offset: 0, 0
+  index: -1
+yu_7
+  rotate: true
+  xy: 2, 267
+  size: 83, 99
+  orig: 83, 99
+  offset: 0, 0
+  index: -1
+yu_8
+  rotate: true
+  xy: 326, 418
+  size: 92, 128
+  orig: 92, 128
+  offset: 0, 0
+  index: -1
+yu_9
+  rotate: false
+  xy: 164, 392
+  size: 160, 118
+  orig: 160, 118
+  offset: 0, 0
+  index: -1

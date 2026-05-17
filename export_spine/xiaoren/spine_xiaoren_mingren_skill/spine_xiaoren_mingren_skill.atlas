@@ -1,0 +1,167 @@
+
+spine_xiaoren_mingren_skill.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_lxw_a/FX_lxw_a_00000
+  rotate: false
+  xy: 261, 315
+  size: 74, 33
+  orig: 105, 45
+  offset: 14, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00001
+  rotate: true
+  xy: 106, 85
+  size: 72, 33
+  orig: 105, 45
+  offset: 15, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00002
+  rotate: false
+  xy: 243, 245
+  size: 71, 33
+  orig: 105, 45
+  offset: 16, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00003
+  rotate: false
+  xy: 211, 109
+  size: 71, 33
+  orig: 105, 45
+  offset: 17, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00004
+  rotate: true
+  xy: 141, 86
+  size: 72, 33
+  orig: 105, 45
+  offset: 16, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00005
+  rotate: true
+  xy: 70, 83
+  size: 73, 34
+  orig: 105, 45
+  offset: 14, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00006
+  rotate: true
+  xy: 176, 86
+  size: 72, 33
+  orig: 105, 45
+  offset: 16, 6
+  index: -1
+FX/FX_lxw_a/FX_lxw_a_00007
+  rotate: false
+  xy: 243, 280
+  size: 72, 33
+  orig: 105, 45
+  offset: 15, 6
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00000
+  rotate: false
+  xy: 281, 174
+  size: 71, 69
+  orig: 112, 112
+  offset: 22, 22
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00001
+  rotate: false
+  xy: 337, 280
+  size: 65, 58
+  orig: 112, 112
+  offset: 21, 27
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00002
+  rotate: true
+  xy: 339, 340
+  size: 70, 71
+  orig: 112, 112
+  offset: 21, 21
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00003
+  rotate: false
+  xy: 156, 226
+  size: 85, 86
+  orig: 112, 112
+  offset: 11, 13
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00004
+  rotate: true
+  xy: 173, 325
+  size: 85, 86
+  orig: 112, 112
+  offset: 11, 14
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00005
+  rotate: true
+  xy: 2, 82
+  size: 74, 66
+  orig: 112, 112
+  offset: 14, 22
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00006
+  rotate: false
+  xy: 261, 350
+  size: 76, 60
+  orig: 112, 112
+  offset: 14, 28
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00007
+  rotate: false
+  xy: 139, 160
+  size: 80, 64
+  orig: 112, 112
+  offset: 12, 23
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00008
+  rotate: true
+  xy: 71, 159
+  size: 82, 66
+  orig: 112, 112
+  offset: 12, 23
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00009
+  rotate: true
+  xy: 2, 158
+  size: 83, 67
+  orig: 112, 112
+  offset: 11, 24
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00010
+  rotate: true
+  xy: 221, 144
+  size: 80, 58
+  orig: 112, 112
+  offset: 20, 28
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00011
+  rotate: false
+  xy: 65, 243
+  size: 89, 69
+  orig: 112, 112
+  offset: 17, 22
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00012
+  rotate: true
+  xy: 104, 314
+  size: 96, 67
+  orig: 112, 112
+  offset: 13, 23
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00013
+  rotate: false
+  xy: 2, 342
+  size: 100, 68
+  orig: 112, 112
+  offset: 10, 23
+  index: -1
+FX/FX_lxw_b/FX_lxw_b_00014
+  rotate: true
+  xy: 2, 245
+  size: 95, 61
+  orig: 112, 112
+  offset: 6, 32
+  index: -1

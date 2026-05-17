@@ -1,0 +1,111 @@
+
+spine_xiaoren_shijieshu_skill.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_qiu/FX_qiu_00000
+  rotate: false
+  xy: 156, 357
+  size: 151, 103
+  orig: 192, 192
+  offset: 17, 44
+  index: -1
+FX/FX_qiu/FX_qiu_00001
+  rotate: false
+  xy: 309, 256
+  size: 149, 102
+  orig: 192, 192
+  offset: 17, 44
+  index: -1
+FX/FX_qiu/FX_qiu_00002
+  rotate: false
+  xy: 309, 360
+  size: 151, 100
+  orig: 192, 192
+  offset: 14, 45
+  index: -1
+FX/FX_qiu/FX_qiu_00003
+  rotate: false
+  xy: 2, 361
+  size: 152, 99
+  orig: 192, 192
+  offset: 12, 45
+  index: -1
+FX/FX_qiu/FX_qiu_00004
+  rotate: false
+  xy: 154, 258
+  size: 149, 97
+  orig: 192, 192
+  offset: 14, 47
+  index: -1
+FX/FX_qiu/FX_qiu_00005
+  rotate: false
+  xy: 2, 257
+  size: 150, 102
+  orig: 192, 192
+  offset: 11, 41
+  index: -1
+FX/FX_qiu/FX_qiu_00006
+  rotate: false
+  xy: 154, 164
+  size: 148, 92
+  orig: 192, 192
+  offset: 11, 50
+  index: -1
+FX/FX_qiu/FX_qiu_00007
+  rotate: false
+  xy: 2, 166
+  size: 146, 89
+  orig: 192, 192
+  offset: 14, 50
+  index: -1
+FX/FX_qiu/FX_qiu_00008
+  rotate: false
+  xy: 304, 167
+  size: 146, 87
+  orig: 192, 192
+  offset: 11, 52
+  index: -1
+FX/FX_qiu/FX_qiu_00009
+  rotate: false
+  xy: 304, 81
+  size: 141, 84
+  orig: 192, 192
+  offset: 14, 53
+  index: -1
+FX/FX_qiu/FX_qiu_00010
+  rotate: false
+  xy: 2, 83
+  size: 141, 81
+  orig: 192, 192
+  offset: 14, 55
+  index: -1
+FX/FX_qiu/FX_qiu_00011
+  rotate: false
+  xy: 145, 5
+  size: 131, 78
+  orig: 192, 192
+  offset: 24, 57
+  index: -1
+FX/FX_qiu/FX_qiu_00012
+  rotate: false
+  xy: 145, 85
+  size: 133, 77
+  orig: 192, 192
+  offset: 22, 57
+  index: -1
+FX/FX_qiu/FX_qiu_00013
+  rotate: false
+  xy: 2, 10
+  size: 128, 71
+  orig: 192, 192
+  offset: 26, 60
+  index: -1
+FX/FX_qiu/FX_qiu_00014
+  rotate: false
+  xy: 278, 11
+  size: 120, 68
+  orig: 192, 192
+  offset: 33, 61
+  index: -1

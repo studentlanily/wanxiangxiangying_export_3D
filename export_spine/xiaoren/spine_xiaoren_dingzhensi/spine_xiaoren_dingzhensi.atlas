@@ -1,0 +1,195 @@
+
+spine_xiaoren_dingzhensi.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dingzhensi_0
+  rotate: false
+  xy: 362, 392
+  size: 108, 38
+  orig: 108, 38
+  offset: 0, 0
+  index: -1
+dingzhensi_1
+  rotate: true
+  xy: 430, 248
+  size: 45, 51
+  orig: 45, 51
+  offset: 0, 0
+  index: -1
+dingzhensi_10
+  rotate: false
+  xy: 213, 399
+  size: 147, 111
+  orig: 147, 111
+  offset: 0, 0
+  index: -1
+dingzhensi_12
+  rotate: false
+  xy: 426, 295
+  size: 63, 95
+  orig: 63, 95
+  offset: 0, 0
+  index: -1
+dingzhensi_13
+  rotate: true
+  xy: 81, 258
+  size: 38, 61
+  orig: 38, 61
+  offset: 0, 0
+  index: -1
+dingzhensi_14
+  rotate: false
+  xy: 152, 280
+  size: 45, 65
+  orig: 45, 65
+  offset: 0, 0
+  index: -1
+dingzhensi_15
+  rotate: false
+  xy: 115, 228
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+dingzhensi_16
+  rotate: true
+  xy: 76, 220
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+dingzhensi_17
+  rotate: false
+  xy: 46, 228
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+dingzhensi_18
+  rotate: true
+  xy: 483, 228
+  size: 31, 24
+  orig: 31, 24
+  offset: 0, 0
+  index: -1
+dingzhensi_19
+  rotate: false
+  xy: 483, 261
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+dingzhensi_2
+  rotate: true
+  xy: 240, 238
+  size: 37, 42
+  orig: 37, 42
+  offset: 0, 0
+  index: -1
+dingzhensi_20
+  rotate: true
+  xy: 320, 229
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+dingzhensi_21
+  rotate: true
+  xy: 369, 251
+  size: 42, 59
+  orig: 42, 59
+  offset: 0, 0
+  index: -1
+dingzhensi_22
+  rotate: false
+  xy: 284, 217
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+dingzhensi_23
+  rotate: true
+  xy: 81, 298
+  size: 47, 69
+  orig: 47, 69
+  offset: 0, 0
+  index: -1
+dingzhensi_24
+  rotate: true
+  xy: 194, 243
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+dingzhensi_25
+  rotate: true
+  xy: 213, 348
+  size: 49, 107
+  orig: 49, 107
+  offset: 0, 0
+  index: -1
+dingzhensi_26
+  rotate: true
+  xy: 2, 269
+  size: 76, 77
+  orig: 76, 78
+  offset: 0, 1
+  index: -1
+dingzhensi_27
+  rotate: true
+  xy: 322, 299
+  size: 91, 102
+  orig: 91, 102
+  offset: 0, 0
+  index: -1
+dingzhensi_3
+  rotate: false
+  xy: 472, 403
+  size: 38, 27
+  orig: 38, 27
+  offset: 0, 0
+  index: -1
+dingzhensi_5
+  rotate: false
+  xy: 2, 235
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+dingzhensi_6
+  rotate: false
+  xy: 2, 347
+  size: 209, 163
+  orig: 209, 163
+  offset: 0, 0
+  index: -1
+dingzhensi_7
+  rotate: false
+  xy: 144, 233
+  size: 48, 45
+  orig: 48, 45
+  offset: 0, 0
+  index: -1
+dingzhensi_8
+  rotate: false
+  xy: 304, 253
+  size: 63, 44
+  orig: 63, 44
+  offset: 0, 0
+  index: -1
+dingzhensi_9
+  rotate: false
+  xy: 213, 277
+  size: 89, 69
+  orig: 89, 69
+  offset: 0, 0
+  index: -1
+mianzhao
+  rotate: false
+  xy: 362, 432
+  size: 133, 78
+  orig: 133, 78
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+spine_wenquan_qian_xiao.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qian_xiao_1
+  rotate: true
+  xy: 2, 2
+  size: 269, 360
+  orig: 269, 360
+  offset: 0, 0
+  index: -1
+qian_xiao_3
+  rotate: false
+  xy: 337, 406
+  size: 293, 236
+  orig: 293, 236
+  offset: 0, 0
+  index: -1
+qian_xiao_4
+  rotate: false
+  xy: 364, 186
+  size: 161, 218
+  orig: 161, 218
+  offset: 0, 0
+  index: -1
+qian_xiao_5
+  rotate: false
+  xy: 2, 273
+  size: 333, 369
+  orig: 333, 369
+  offset: 0, 0
+  index: -1

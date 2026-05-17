@@ -1,0 +1,209 @@
+
+spine_xiaoren_seyu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+seyu_0
+  rotate: true
+  xy: 195, 335
+  size: 74, 177
+  orig: 74, 177
+  offset: 0, 0
+  index: -1
+seyu_1
+  rotate: false
+  xy: 225, 159
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+seyu_10
+  rotate: false
+  xy: 149, 194
+  size: 124, 50
+  orig: 124, 50
+  offset: 0, 0
+  index: -1
+seyu_11
+  rotate: true
+  xy: 115, 114
+  size: 56, 105
+  orig: 56, 105
+  offset: 0, 0
+  index: -1
+seyu_12
+  rotate: true
+  xy: 461, 376
+  size: 131, 46
+  orig: 131, 46
+  offset: 0, 0
+  index: -1
+seyu_13
+  rotate: false
+  xy: 2, 317
+  size: 191, 190
+  orig: 191, 190
+  offset: 0, 0
+  index: -1
+seyu_14
+  rotate: false
+  xy: 101, 86
+  size: 83, 26
+  orig: 83, 26
+  offset: 0, 0
+  index: -1
+seyu_15
+  rotate: false
+  xy: 222, 110
+  size: 103, 32
+  orig: 103, 32
+  offset: 0, 0
+  index: -1
+seyu_16
+  rotate: true
+  xy: 2, 80
+  size: 40, 97
+  orig: 40, 97
+  offset: 0, 0
+  index: -1
+seyu_17
+  rotate: false
+  xy: 2, 245
+  size: 145, 70
+  orig: 145, 70
+  offset: 0, 0
+  index: -1
+seyu_18
+  rotate: true
+  xy: 327, 105
+  size: 37, 53
+  orig: 37, 53
+  offset: 0, 0
+  index: -1
+seyu_19
+  rotate: false
+  xy: 275, 144
+  size: 112, 81
+  orig: 112, 81
+  offset: 0, 0
+  index: -1
+seyu_2
+  rotate: true
+  xy: 117, 204
+  size: 39, 28
+  orig: 39, 28
+  offset: 0, 0
+  index: -1
+seyu_20
+  rotate: true
+  xy: 389, 79
+  size: 72, 105
+  orig: 72, 105
+  offset: 0, 0
+  index: -1
+seyu_21
+  rotate: true
+  xy: 461, 351
+  size: 23, 41
+  orig: 23, 41
+  offset: 0, 0
+  index: -1
+seyu_22
+  rotate: true
+  xy: 195, 411
+  size: 96, 184
+  orig: 96, 184
+  offset: 0, 0
+  index: -1
+seyu_23
+  rotate: false
+  xy: 195, 246
+  size: 159, 87
+  orig: 159, 87
+  offset: 0, 0
+  index: -1
+seyu_24
+  rotate: false
+  xy: 381, 337
+  size: 78, 170
+  orig: 78, 170
+  offset: 0, 0
+  index: -1
+seyu_25
+  rotate: true
+  xy: 149, 259
+  size: 56, 24
+  orig: 56, 24
+  offset: 0, 0
+  index: -1
+seyu_26
+  rotate: true
+  xy: 389, 153
+  size: 72, 112
+  orig: 72, 112
+  offset: 0, 0
+  index: -1
+seyu_27
+  rotate: false
+  xy: 2, 122
+  size: 111, 79
+  orig: 111, 79
+  offset: 0, 0
+  index: -1
+seyu_28
+  rotate: true
+  xy: 356, 264
+  size: 69, 151
+  orig: 69, 151
+  offset: 0, 0
+  index: -1
+seyu_3
+  rotate: true
+  xy: 186, 82
+  size: 26, 74
+  orig: 26, 74
+  offset: 0, 0
+  index: -1
+seyu_4
+  rotate: true
+  xy: 2, 203
+  size: 40, 113
+  orig: 40, 113
+  offset: 0, 0
+  index: -1
+seyu_5
+  rotate: false
+  xy: 356, 227
+  size: 125, 35
+  orig: 125, 35
+  offset: 0, 0
+  index: -1
+seyu_6
+  rotate: false
+  xy: 275, 237
+  size: 79, 7
+  orig: 79, 7
+  offset: 0, 0
+  index: -1
+seyu_7
+  rotate: false
+  xy: 115, 172
+  size: 108, 20
+  orig: 108, 20
+  offset: 0, 0
+  index: -1
+seyu_8
+  rotate: false
+  xy: 175, 296
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+seyu_9
+  rotate: false
+  xy: 461, 336
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
