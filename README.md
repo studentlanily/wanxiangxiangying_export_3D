@@ -1,0 +1,2 @@
+# wanxiangxiangying_export_3D
+对软件万象相印3D资源的解包
